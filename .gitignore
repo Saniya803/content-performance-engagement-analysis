@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment and editor
+.env
+.vscode/
+
+# Datasets
+data/raw/
+data/processed/
+
+# Database files
+*.duckdb
+*.duckdb.wal
+
+# System files
+.DS_Store
+Thumbs.db
