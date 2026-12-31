@@ -1,0 +1,16 @@
+{
+  "raw_observations": 256239,
+  "invalid_required_records_removed": 0,
+  "identical_analytical_records_removed": 78,
+  "conflicting_records_removed": 6176,
+  "conflicting_keys": 3088,
+  "clean_observations": 249985,
+  "unique_videos": 81449,
+  "video_period_records": 81449,
+  "modeling_records": 78496,
+  "collection_dates": 1348,
+  "missing_descriptions_retained": 19248,
+  "unmapped_category_observations_retained": 80,
+  "zero_view_observations_retained": 16,
+  "retention_percentage": 97.56
+}

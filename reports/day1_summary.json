@@ -1,0 +1,166 @@
+{
+  "status": "Completed",
+  "cleaning_audit": {
+    "raw_observations": 256239,
+    "invalid_required_records_removed": 0,
+    "identical_analytical_records_removed": 78,
+    "conflicting_records_removed": 6176,
+    "conflicting_keys": 3088,
+    "clean_observations": 249985,
+    "unique_videos": 81449,
+    "video_period_records": 81449,
+    "modeling_records": 78496,
+    "collection_dates": 1348,
+    "missing_descriptions_retained": 19248,
+    "unmapped_category_observations_retained": 80,
+    "zero_view_observations_retained": 16,
+    "retention_percentage": 97.56
+  },
+  "validation": {
+    "total_checks": 19,
+    "passed": 19,
+    "failed": 0,
+    "checks": [
+      {
+        "check": "invalid_video_ids",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "invalid_required_dates",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "negative_counts",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "duplicate_snapshot_keys",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "duplicate_summary_keys",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "duplicate_period_keys",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "duplicate_model_keys",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "invalid_engagement_denominator",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "invalid_upload_hours",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "negative_trending_times",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "invalid_model_targets",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "invalid_calendar_segment",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "disabled_engagement_not_masked",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "model_publication_outside_collection_segment",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "video_summary_reconciliation",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "period_summary_reconciliation",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "cleaning_record_reconciliation",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "non_empty_analytical_dataset",
+        "failed_records": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "snapshot_to_clean_table_reconciliation",
+        "failed_records": 0,
+        "status": "PASS"
+      }
+    ]
+  },
+  "exported_files": [
+    {
+      "table": "video_snapshots",
+      "filename": "video_snapshots.parquet",
+      "records": 249985,
+      "file_size_mb": 15.284,
+      "record_reconciliation": "PASS"
+    },
+    {
+      "table": "video_summary",
+      "filename": "video_summary.parquet",
+      "records": 81449,
+      "file_size_mb": 8.346,
+      "record_reconciliation": "PASS"
+    },
+    {
+      "table": "video_period_summary",
+      "filename": "video_period_summary.parquet",
+      "records": 81449,
+      "file_size_mb": 8.033,
+      "record_reconciliation": "PASS"
+    },
+    {
+      "table": "modeling_dataset",
+      "filename": "modeling_dataset.parquet",
+      "records": 78496,
+      "file_size_mb": 1.778,
+      "record_reconciliation": "PASS"
+    },
+    {
+      "table": "categories",
+      "filename": "categories.parquet",
+      "records": 31,
+      "file_size_mb": 0.001,
+      "record_reconciliation": "PASS"
+    },
+    {
+      "table": "collection_calendar",
+      "filename": "collection_calendar.parquet",
+      "records": 1348,
+      "file_size_mb": 0.004,
+      "record_reconciliation": "PASS"
+    }
+  ],
+  "runtime_seconds": 10.12
+}

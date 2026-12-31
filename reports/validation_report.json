@@ -1,0 +1,102 @@
+{
+  "total_checks": 19,
+  "passed": 19,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "invalid_video_ids",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "invalid_required_dates",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "negative_counts",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "duplicate_snapshot_keys",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "duplicate_summary_keys",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "duplicate_period_keys",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "duplicate_model_keys",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "invalid_engagement_denominator",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "invalid_upload_hours",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "negative_trending_times",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "invalid_model_targets",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "invalid_calendar_segment",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "disabled_engagement_not_masked",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "model_publication_outside_collection_segment",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "video_summary_reconciliation",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "period_summary_reconciliation",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "cleaning_record_reconciliation",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "non_empty_analytical_dataset",
+      "failed_records": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "snapshot_to_clean_table_reconciliation",
+      "failed_records": 0,
+      "status": "PASS"
+    }
+  ]
+}

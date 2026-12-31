@@ -1,0 +1,44 @@
+[
+  {
+    "table": "video_snapshots",
+    "filename": "video_snapshots.parquet",
+    "records": 249985,
+    "file_size_mb": 15.284,
+    "record_reconciliation": "PASS"
+  },
+  {
+    "table": "video_summary",
+    "filename": "video_summary.parquet",
+    "records": 81449,
+    "file_size_mb": 8.346,
+    "record_reconciliation": "PASS"
+  },
+  {
+    "table": "video_period_summary",
+    "filename": "video_period_summary.parquet",
+    "records": 81449,
+    "file_size_mb": 8.033,
+    "record_reconciliation": "PASS"
+  },
+  {
+    "table": "modeling_dataset",
+    "filename": "modeling_dataset.parquet",
+    "records": 78496,
+    "file_size_mb": 1.778,
+    "record_reconciliation": "PASS"
+  },
+  {
+    "table": "categories",
+    "filename": "categories.parquet",
+    "records": 31,
+    "file_size_mb": 0.001,
+    "record_reconciliation": "PASS"
+  },
+  {
+    "table": "collection_calendar",
+    "filename": "collection_calendar.parquet",
+    "records": 1348,
+    "file_size_mb": 0.004,
+    "record_reconciliation": "PASS"
+  }
+]
