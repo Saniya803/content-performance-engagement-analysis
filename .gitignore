@@ -1,5 +1,6 @@
-# Virtual environment
+# Virtual environments
 .venv/
+venv/
 
 # Python cache
 __pycache__/
@@ -12,13 +13,16 @@ __pycache__/
 .env
 .vscode/
 
-# Datasets
+# Raw and processed datasets
 data/raw/
 data/processed/
 
-# Database files
+# Analytical databases
 *.duckdb
 *.duckdb.wal
+
+# Generated IDE files
+.github/modernize/
 
 # System files
 .DS_Store
