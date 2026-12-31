@@ -1,0 +1,7 @@
+{
+    "country": "India",
+    "expected_records": 256239,
+    "ingested_records": 256239,
+    "category_count": 31,
+    "record_reconciliation": "PASS"
+}
