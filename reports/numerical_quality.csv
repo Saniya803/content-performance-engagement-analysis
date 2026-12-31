@@ -1,0 +1,5 @@
+column_name,missing_values,invalid_values,negative_values,zero_values,minimum,maximum,mean,median
+view_count,0,0,0,16,0,264407389,2775007.47,937003.0
+likes,0,0,0,2440,0,16115240,136654.36,35748.0
+dislikes,0,0,0,163885,0,12341474,2288.07,0.0
+comment_count,0,0,0,2673,0,6738565,8114.98,1092.0
