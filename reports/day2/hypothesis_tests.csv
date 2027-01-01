@@ -1,0 +1,11 @@
+analysis_period,hypothesis,test,n,effect_size_name,effect_size,p_value,note,p_holm,significant_at_0_05
+2020_2024_Historical,Category and trending speed,Kruskal-Wallis,75944,epsilon_squared,0.011721998231197132,2.0710078502479074e-185,"13 groups, each n>=30",1.8639070652231167e-184,Yes
+2020_2024_Historical,Category and engagement,Kruskal-Wallis,77452,epsilon_squared,0.20341510783977942,0.0,"14 groups, each n>=30",0.0,Yes
+2020_2024_Historical,Weekend vs weekday engagement,Mann-Whitney U,77477,rank_biserial_weekend_vs_weekday,0.059095176894747414,2.361137934206637e-36,Weekend n=20621; weekday n=56856,1.1805689671033184e-35,Yes
+2020_2024_Historical,Title length and views,Spearman,78725,spearman_rho,-0.06906681944970164,7.478687074966519e-84,,5.2350809524765635e-83,Yes
+2020_2024_Historical,Tag count and trending speed,Spearman,75997,spearman_rho,-0.04847403369215638,8.96383519413886e-41,,5.3783011164833155e-40,Yes
+2026_December,Category and trending speed,Kruskal-Wallis,2449,epsilon_squared,0.23714915067091502,5.50882592897444e-125,"5 groups, each n>=30",4.407060743179552e-124,Yes
+2026_December,Category and engagement,Kruskal-Wallis,2555,epsilon_squared,0.01748712372981473,7.102293260799585e-10,"5 groups, each n>=30",2.1306879782398754e-09,Yes
+2026_December,Weekend vs weekday engagement,Mann-Whitney U,2604,rank_biserial_weekend_vs_weekday,0.027128438363037466,0.2782463874166594,Weekend n=747; weekday n=1857,0.2782463874166594,No
+2026_December,Title length and views,Spearman,2724,spearman_rho,-0.2356747649527541,1.0781691836548951e-35,,4.3126767346195804e-35,Yes
+2026_December,Tag count and trending speed,Spearman,2499,spearman_rho,0.07596168696695671,0.00014416145643158943,,0.00028832291286317886,Yes

@@ -1,0 +1,13 @@
+{
+  "validation_start": "2022-11-10",
+  "historical_test_start": "2023-07-30",
+  "historical_eligible_records": 75997,
+  "train": 45488,
+  "validation": 15126,
+  "historical_test": 15229,
+  "final_training": 60695,
+  "december_external_test": 2499,
+  "historical_boundary_exclusions": 154,
+  "overlap_check": "PASS",
+  "future_label_check": "PASS"
+}

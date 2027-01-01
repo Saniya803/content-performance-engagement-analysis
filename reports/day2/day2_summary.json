@@ -1,0 +1,141 @@
+{
+  "status": "Completed",
+  "day1_counts": {
+    "video_snapshots": 249985,
+    "video_summary": 81449,
+    "video_period_summary": 81449,
+    "modeling_dataset": 78496,
+    "collection_calendar": 1348
+  },
+  "sql_queries": 25,
+  "charts": 9,
+  "hypotheses_planned": 10,
+  "hypotheses_executed": 10,
+  "holm_significant": 9,
+  "models_compared": 4,
+  "selected_model": "Median baseline",
+  "split": {
+    "validation_start": "2022-11-10",
+    "historical_test_start": "2023-07-30",
+    "historical_eligible_records": 75997,
+    "train": 45488,
+    "validation": 15126,
+    "historical_test": 15229,
+    "final_training": 60695,
+    "december_external_test": 2499,
+    "historical_boundary_exclusions": 154,
+    "overlap_check": "PASS",
+    "future_label_check": "PASS"
+  },
+  "metrics": [
+    {
+      "model": "Median baseline",
+      "split": "historical_validation",
+      "n": 15126,
+      "mae_days": 0.2396535766,
+      "rmse_days": 0.5674753701,
+      "r2": -0.0090072825,
+      "validation_selected": true
+    },
+    {
+      "model": "Ridge linear regression",
+      "split": "historical_validation",
+      "n": 15126,
+      "mae_days": 0.3405633333,
+      "rmse_days": 0.5553154892,
+      "r2": 0.0337715035,
+      "validation_selected": false
+    },
+    {
+      "model": "Random forest",
+      "split": "historical_validation",
+      "n": 15126,
+      "mae_days": 0.3386471703,
+      "rmse_days": 0.532481911,
+      "r2": 0.1115970641,
+      "validation_selected": false
+    },
+    {
+      "model": "Histogram gradient boosting",
+      "split": "historical_validation",
+      "n": 15126,
+      "mae_days": 0.3368659778,
+      "rmse_days": 0.531992241,
+      "r2": 0.1132302625,
+      "validation_selected": false
+    },
+    {
+      "model": "Median baseline",
+      "split": "historical_test",
+      "n": 15229,
+      "mae_days": 0.2660713113,
+      "rmse_days": 0.6360996457,
+      "r2": -0.0006141805,
+      "validation_selected": true
+    },
+    {
+      "model": "Median baseline",
+      "split": "december_external_test",
+      "n": 2499,
+      "mae_days": 0.5994397759,
+      "rmse_days": 1.598819092,
+      "r2": -0.0948501835,
+      "validation_selected": true
+    },
+    {
+      "model": "Ridge linear regression",
+      "split": "historical_test",
+      "n": 15229,
+      "mae_days": 0.3533924633,
+      "rmse_days": 0.6106596998,
+      "r2": 0.0778217694,
+      "validation_selected": false
+    },
+    {
+      "model": "Ridge linear regression",
+      "split": "december_external_test",
+      "n": 2499,
+      "mae_days": 0.7724779428,
+      "rmse_days": 1.6592626072,
+      "r2": -0.179196812,
+      "validation_selected": false
+    },
+    {
+      "model": "Random forest",
+      "split": "historical_test",
+      "n": 15229,
+      "mae_days": 0.3395983687,
+      "rmse_days": 0.5853811538,
+      "r2": 0.1525895432,
+      "validation_selected": false
+    },
+    {
+      "model": "Random forest",
+      "split": "december_external_test",
+      "n": 2499,
+      "mae_days": 0.7732578387,
+      "rmse_days": 1.6245274247,
+      "r2": -0.130342713,
+      "validation_selected": false
+    },
+    {
+      "model": "Histogram gradient boosting",
+      "split": "historical_test",
+      "n": 15229,
+      "mae_days": 0.3358990984,
+      "rmse_days": 0.5816177953,
+      "r2": 0.1634503579,
+      "validation_selected": false
+    },
+    {
+      "model": "Histogram gradient boosting",
+      "split": "december_external_test",
+      "n": 2499,
+      "mae_days": 0.772864706,
+      "rmse_days": 1.6359137173,
+      "r2": -0.1462433582,
+      "validation_selected": false
+    }
+  ],
+  "runtime_seconds": 46.6
+}
