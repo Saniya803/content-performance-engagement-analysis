@@ -123,28 +123,28 @@
       "table": "video_snapshots",
       "filename": "video_snapshots.parquet",
       "records": 249985,
-      "file_size_mb": 15.284,
+      "file_size_mb": 15.267,
       "record_reconciliation": "PASS"
     },
     {
       "table": "video_summary",
       "filename": "video_summary.parquet",
       "records": 81449,
-      "file_size_mb": 8.346,
+      "file_size_mb": 8.336,
       "record_reconciliation": "PASS"
     },
     {
       "table": "video_period_summary",
       "filename": "video_period_summary.parquet",
       "records": 81449,
-      "file_size_mb": 8.033,
+      "file_size_mb": 8.032,
       "record_reconciliation": "PASS"
     },
     {
       "table": "modeling_dataset",
       "filename": "modeling_dataset.parquet",
       "records": 78496,
-      "file_size_mb": 1.778,
+      "file_size_mb": 1.781,
       "record_reconciliation": "PASS"
     },
     {
@@ -162,5 +162,5 @@
       "record_reconciliation": "PASS"
     }
   ],
-  "runtime_seconds": 10.12
+  "runtime_seconds": 17.35
 }
